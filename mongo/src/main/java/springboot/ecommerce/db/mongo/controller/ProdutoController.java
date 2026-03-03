@@ -13,8 +13,14 @@ public class ProdutoController {
     private ProdutoRepository repo;
 
     @PostMapping
-    public Produto salvar(@RequestBody Produto p) { return repo.save(p); }
+    public Produto salvar(@RequestBody Produto p) {
+        return repo.save(p);
+    }
 
     @GetMapping
-    public List<Produto> listar() { return repo.findAll(); }
+    public List<Produto> listar() {
+        return repo.findAll();
+    }
+
+
 }
